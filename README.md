@@ -1,7 +1,6 @@
 # Simple Python Calculator
 
-A beginner-friendly calculator for practicing Python arithmetic.
-
+A beginner-friendly calculator for practicing Python arithmetic and demonstrating Git and GitHub workflows.
 ## Features
 
 - Addition (+)
