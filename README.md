@@ -1,6 +1,6 @@
 # Simple Python Calculator
 
-A beginner-friendly calculator for basic arithmetic.
+A beginner-friendly calculator for practicing Python arithmetic.
 
 ## Features
 
